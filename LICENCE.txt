@@ -1,0 +1,11 @@
+Comptoir - démonstration
+Copyright (c) 2026 Ibrahim Tomota (Tomota113). Tous droits réservés.
+
+Vous pouvez télécharger et essayer cette démonstration gratuitement, et partager le lien de
+cette page. Sans accord écrit de l'auteur, vous ne pouvez ni la revendre, ni la modifier, ni
+en extraire le code, ni vous en servir pour tenir une boutique.
+
+La démonstration est fournie telle quelle, sans aucune garantie.
+
+Les logiciels libres livrés avec elle gardent leur propre licence, indiquée dans le fichier
+LICENCES-TIERS.txt de chaque téléchargement.
